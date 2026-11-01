@@ -20,6 +20,8 @@ import json
 from pathlib import Path
 
 
+import utils.transport
+import utils.session
 def main():
     root = Path(__file__).resolve().parents[1]
     try:
